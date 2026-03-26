@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K9 College | Professionele Hondentraining & Gedragsadvies</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { font-family: 'Poppins', sans-serif; color: #333; scroll-behavior: smooth; }
+        :root { --primary-orange: #ff6f00; --dark-bg: #1a1a1a; }
+
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('Header.png.jpg') center/cover no-repeat;
+            height: 70vh;
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+
+        .btn-orange { background-color: var(--primary-orange); color: white; border-radius: 50px; padding: 12px 30px; font-weight: 600; border: none; text-decoration: none; transition: 0.3s; }
+        .btn-orange:hover { background-color: #e65c00; color: white; transform: translateY(-2px); }
+
+        section { padding: 80px 0; }
+        .section-title { font-weight: 700; margin-bottom: 50px; position: relative; padding-bottom: 15px; text-align: center; }
+        .section-title::after { content: ''; width: 60px; height: 3px; background: var(--primary-orange); position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); }
+
+        /* Lessen Kaarten - Vaste Hoogte */
+        .lessen-card { border: none; border-radius: 20px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); transition: 0.3s; height: 100%; display: flex; flex-direction: column; background: #fff; }
+        .lessen-card:hover { transform: translateY(-10px); }
+        .lessen-card-img-container { width: 100%; height: 250px; overflow: hidden; }
+        .lessen-card-img-container img { width: 100%; height: 100%; object-fit: cover; }
+        .lessen-card-body { padding: 30px; flex-grow: 1; display: flex; flex-direction: column; justify-content: space-between; text-align: center; }
+
+        /* Prijzen Kaarten */
+        .price-card { background: #fff; padding: 30px; border-radius: 20px; box-shadow: 0 5px 20px rgba(0,0,0,0.05); transition: 0.3s; height: 100%; border: 1px solid #eee; }
+        .price-card:hover { border-color: var(--primary-orange); }
+        .price-tag { font-size: 2rem; font-weight: 700; color: var(--primary-orange); margin: 15px 0; }
+        .price-list { list-style: none; padding: 0; text-align: left; font-size: 0.9rem; }
+        .price-list li { margin-bottom: 8px; }
+        .price-list li i { color: var(--primary-orange); margin-right: 8px; }
+
+        footer { background: var(--dark-bg); color: #aaa; padding: 40px 0; }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top py-3">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">K9 COLLEGE</a>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-center">
+                <li class="nav-item"><a class="nav-link" href="#diensten">Trainingen</a></li>
+                <li class="nav-item"><a class="nav-link" href="#prijzen">Tarieven</a></li>
+                <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+                <li class="nav-item ms-lg-3"><a class="btn btn-orange" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<header class="hero text-center">
+    <div class="container">
+        <h1 class="display-3 fw-bold mb-3">Hondentraining & Gedrag</h1>
+        <p class="lead mb-4">Professionele begeleiding voor een gelukkige hond en een ontspannen baas.</p>
+        <a href="#diensten" class="btn btn-orange btn-lg shadow">Bekijk aanbod</a>
+    </div>
+</header>
+
+<section id="diensten" class="bg-light">
+    <div class="container">
+        <h2 class="section-title">Onze Trainingen</h2>
+        <div class="row g-4 mt-2">
+            <div class="col-md-4">
+                <div class="lessen-card">
+                    <div class="lessen-card-img-container"><img src="1.png.jpg" alt="Basis"></div>
+                    <div class="lessen-card-body">
+                        <div>
+                            <h5 class="fw-bold">Privéles (Pups & Basis)</h5>
+                            <p class="text-muted small">Persoonlijke coaching voor de opvoeding van je pup of jonge hond. We leggen een stabiele basis in je eigen omgeving.</p>
+                        </div>
+                        <a href="#contact" class="btn btn-orange mt-3">Meld je aan</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="lessen-card">
+                    <div class="lessen-card-img-container"><img src="2.png.jpg" alt="Gedrag"></div>
+                    <div class="lessen-card-body">
+                        <div>
+                            <h5 class="fw-bold">Gedragsconsult</h5>
+                            <p class="text-muted small">Voor honden met uitdagend gedrag zoals uitvallen, angst of agressie. We maken een uitgebreid plan van aanpak.</p>
+                        </div>
+                        <a href="#contact" class="btn btn-orange mt-3">Hulp nodig?</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="lessen-card">
+                    <div class="lessen-card-img-container"><img src="3.png.jpg" alt="Prive"></div>
+                    <div class="lessen-card-body">
+                        <div>
+                            <h5 class="fw-bold">Online Advies</h5>
+                            <p class="text-muted small">Heb je een korte vraag over gedrag of opvoeding? Plan een videocall voor direct deskundig advies.</p>
+                        </div>
+                        <a href="#contact" class="btn btn-orange mt-3">Boek call</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="prijzen">
+    <div class="container text-center">
+        <h2 class="section-title">Tarieven</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="price-card">
+                    <h5 class="fw-bold">Losse Sessie</h5>
+                    <div class="price-tag">€75,-</div>
+                    <ul class="price-list mb-4">
+                        <li><i class="fas fa-check"></i> 45 tot 60 minuten</li>
+                        <li><i class="fas fa-check"></i> Training aan huis</li>
+                        <li><i class="fas fa-check"></i> Directe feedback</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="price-card border-orange shadow">
+                    <h5 class="fw-bold">Intake Gedrag</h5>
+                    <div class="price-tag">€110,-</div>
+                    <ul class="price-list mb-4">
+                        <li><i class="fas fa-check"></i> Uitgebreide analyse</li>
+                        <li><i class="fas fa-check"></i> Verslag & plan van aanpak</li>
+                        <li><i class="fas fa-check"></i> ± 90 minuten</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="price-card">
+                    <h5 class="fw-bold">Pakket (5 lessen)</h5>
+                    <div class="price-tag">€350,-</div>
+                    <ul class="price-list mb-4">
+                        <li><i class="fas fa-check"></i> Voordeliger tarief</li>
+                        <li><i class="fas fa-check"></i> Intensieve begeleiding</li>
+                        <li><i class="fas fa-check"></i> Inclusief support</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <p class="mt-4 text-muted small">* Prijzen zijn exclusief reiskosten (€0,35 per km buiten regio).</p>
+    </div>
+</section>
+
+<section id="contact" class="bg-light">
+    <div class="container text-center">
+        <h2 class="section-title">Contact</h2>
+        <p>Wil je een afspraak maken? Vul het formulier in en we bellen je terug.</p>
+        <form class="mx-auto" style="max-width: 600px;">
+            <div class="row g-3">
+                <div class="col-md-6"><input type="text" class="form-control border-0" placeholder="Je naam"></div>
+                <div class="col-md-6"><input type="email" class="form-control border-0" placeholder="E-mail"></div>
+                <div class="col-12"><textarea class="form-control border-0" rows="4" placeholder="Vertel iets over je hond..."></textarea></div>
+                <div class="col-12"><button class="btn btn-orange w-100 py-3">Verstuur aanvraag</button></div>
+            </div>
+        </form>
+    </div>
+</section>
+
+<footer class="text-center">
+    <div class="container">
+        <p class="text-white mb-1">© 2026 K9 College</p>
+        <p class="small">KVK: 87671107 | BTW: NL004464853B04</p>
+    </div>
+</footer>
+
+</body>
+</html>
